@@ -2,11 +2,23 @@
     display: flex;
     justify-content: center;
     cursor: pointer;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+}
+
+.logoText {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; /* Modern sans-serif */
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.2em; /* Aesthetic spacing */
+    text-transform: uppercase;
+    margin: 0;
+    line-height: 1;
 }
 
 @media (max-width: 800px) {
-    .root svg {
-        width: 90px;
-        height: 16.67px;
+    .logoText {
+        font-size: 20px;
     }
 }
